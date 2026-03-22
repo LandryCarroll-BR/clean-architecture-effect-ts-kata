@@ -1,0 +1,14 @@
+{
+  "name": "@recipe-management/domain",
+  "version": "1.0.0",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "effect": "^3.21.0"
+  },
+  "devDependencies": {
+    "@tooling/typescript-config": "workspace:*",
+    "@tooling/eslint-config": "workspace:*"
+  }
+}

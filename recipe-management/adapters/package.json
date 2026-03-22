@@ -1,0 +1,14 @@
+{
+  "name": "@recipe-management/adapters",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "effect": "^3.21.0",
+    "@recipe-management/application": "workspace:*"
+  },
+  "devDependencies": {
+    "@tooling/eslint-config": "workspace:*",
+    "@tooling/typescript-config": "workspace:*"
+  }
+}

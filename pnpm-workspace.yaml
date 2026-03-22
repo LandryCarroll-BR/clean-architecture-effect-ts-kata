@@ -3,3 +3,4 @@ packages:
   - "recipe-management/*"
   - "tooling/*"
   - "design-system/*"
+  - "core/*"
