@@ -14,6 +14,7 @@
     "@design-system/ui": "workspace:*",
     "@recipe-management/factories": "workspace:*",
     "@recipe-management/infrastructure": "workspace:*",
+    "@recipe-management/adapters": "workspace:*",
     "effect": "^3.21.0",
     "next": "16.2.0",
     "react": "^19.2.0",

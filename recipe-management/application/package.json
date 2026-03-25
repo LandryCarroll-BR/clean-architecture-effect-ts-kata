@@ -6,7 +6,7 @@
   },
   "dependencies": {
     "effect": "^3.21.0",
-    "@recipe-management/domain": "workspace:*"
+    "@domain/entities": "workspace:*"
   },
   "devDependencies": {
     "@tooling/typescript-config": "workspace:*",

@@ -1,15 +1,11 @@
-import { Recipe } from "@recipe-management/domain/recipe";
-import { Context, Data, Effect } from "effect";
+import { Recipe } from "@domain/entities/recipe";
+import { Context, Effect } from "effect";
+import { ApplicationError } from "../errors/application-error";
 
 export class RecipeGateway extends Context.Tag("RecipeGateway")<
   RecipeGateway,
   {
-    saveRecipe(recipe: Recipe): Effect.Effect<Recipe, RecipeGatewayError>;
-    getRecipes(): Effect.Effect<Recipe[]>;
+    saveRecipe(recipe: Recipe): Effect.Effect<Recipe, ApplicationError>;
+    getRecipes(): Effect.Effect<Recipe[], ApplicationError>;
   }
 >() {}
-
-class RecipeGatewayError extends Data.TaggedError("RecipeGatewayError")<{
-  message: string;
-  cause: unknown;
-}> {}

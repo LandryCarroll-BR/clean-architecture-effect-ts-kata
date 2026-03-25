@@ -6,7 +6,7 @@
   },
   "dependencies": {
     "effect": "^3.21.0",
-    "@recipe-management/domain": "workspace:*",
+    "@domain/entities": "workspace:*",
     "@recipe-management/application": "workspace:*",
     "@recipe-management/adapters": "workspace:*",
     "@recipe-management/infrastructure": "workspace:*"

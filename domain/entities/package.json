@@ -1,5 +1,5 @@
 {
-  "name": "@recipe-management/domain",
+  "name": "@domain/entities",
   "version": "1.0.0",
   "exports": {
     "./*": "./src/*.ts"

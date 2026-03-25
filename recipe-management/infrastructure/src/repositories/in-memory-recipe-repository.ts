@@ -1,6 +1,6 @@
 import { Effect, Layer, Ref } from "effect";
 import { RecipeGateway } from "@recipe-management/application/data-access/recipe-gateway";
-import { Recipe } from "@recipe-management/domain/recipe";
+import { Recipe } from "@domain/entities/recipe";
 
 export const InMemoryRecipeGateway = Layer.effect(
   RecipeGateway,
